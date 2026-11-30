@@ -3,3 +3,4 @@
 0. Print list - Created a function that prints all elements of a doubly linked list and returns the number of nodes.
 1. List length - Created a function that returns the number of nodes in a doubly linked list.
 2. Add node - Created a function that adds a new node at the beginning of a doubly linked list.
+3. Add node at the end - Created a function that adds a new node at the end of a doubly linked list.
