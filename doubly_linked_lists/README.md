@@ -7,3 +7,4 @@
 4. Free list - Created a function that frees all nodes of a doubly linked list.
 5. Get node at index - Created a function that returns the node at a given index in a doubly linked list.
 6. Sum list - Created a function that returns the sum of all node values in a doubly linked list.
+7. Insert at index - Created a function that inserts a new node at a given index in a doubly linked list.
